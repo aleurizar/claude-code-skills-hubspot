@@ -1,0 +1,26 @@
+{
+  "name": "hubspot-revops",
+  "displayName": "HubSpot RevOps",
+  "version": "0.1.0",
+  "description": "HubSpot RevOps pack from Baseloop. 34 skills for auditing, cleaning, deduping, suppressing, enriching, and segmenting a HubSpot portal so it stays usable for go-to-market.",
+  "author": {
+    "name": "Baseloop",
+    "url": "https://baseloop.io"
+  },
+  "homepage": "https://baseloop.io",
+  "keywords": [
+    "hubspot",
+    "revops",
+    "crm-hygiene",
+    "data-cleanup",
+    "enrichment",
+    "suppression",
+    "baseloop"
+  ],
+  "mcpServers": {
+    "baseloop": {
+      "type": "http",
+      "url": "https://api-v2.baseloop.io/v1/mcp"
+    }
+  }
+}
